@@ -1,0 +1,11 @@
+number = int(input("Find fibonacci series upto Nth Term\n\nEnter Nth Value:  "))
+fibonacci_prev = 0
+fibonacci_current = 1
+for i in range(1,number+1):
+    if(i>2):
+        fibonacci_prev, fibonacci_current = fibonacci_current, fibonacci_current + fibonacci_prev
+        print(fibonacci_current, end=" ")
+    elif(i==1):
+        print(fibonacci_prev, end=" ")
+    elif(i==2):
+        print(fibonacci_current, end=" ")
